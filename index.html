@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>JobTrack</h1>
+    <p>Track your job applications in one place</p>
+</header>
+
+<main>
+
+    <section class="form-section">
+        <h2>Add Job Application</h2>
+
+        <input type="text" id="company" placeholder="Company Name">
+
+        <input type="text" id="role" placeholder="Job Role">
+
+        <select id="status">
+            <option value="Applied">Applied</option>
+            <option value="Interview">Interview</option>
+            <option value="Selected">Selected</option>
+            <option value="Rejected">Rejected</option>
+        </select>
+
+        <button onclick="addJob()">Add Application</button>
+    </section>
+
+    <section class="jobs-section">
+        <h2>My Applications</h2>
+        <div id="jobList"></div>
+    </section>
+
+</main>
+
+<footer>
+    <p>JobTrack © 2026 | GitHub Project</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
